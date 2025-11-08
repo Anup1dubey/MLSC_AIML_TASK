@@ -1,0 +1,93 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+body {
+  background: linear-gradient(to right, #1f48ed, #d5e5f2);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.chatbot {
+  width: 450px;
+  height: 250px;
+  border: 2px solid black ;
+  background: #deeeef;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  text-align: center;
+}
+
+header h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+
+#output {
+  background: #f1f1f1;
+  border-radius: 10px;
+  padding: 15px;
+  min-height: 80px;
+  font-size: 16px;
+  color: #333;
+  border: 2px solid black
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+
+#jokeBtn {
+  padding: 10px 20px;
+  background: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+#jokeBtn:hover {
+  background: #e68900;
+}
+
+
+#speakBtn {
+  background: #fff;
+  border: 2px solid #ff9800;
+  color: #ff9800;
+  border-radius: 8px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#speakBtn:hover {
+  background: #ff9800;
+  color: #fff;
+}
+
+
+.material-symbols-outlined {
+  vertical-align: middle;
+  font-variation-settings:
+    'FILL' 0,
+    'wght' 500,
+    'GRAD' 0,
+    'opsz' 24;
+}
